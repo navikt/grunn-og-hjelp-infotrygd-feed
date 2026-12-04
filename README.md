@@ -2,6 +2,21 @@
 
 App som publiserer grunn- og hjelpestønad-hendelser til Infotrygd.
 
+## Installer fnr-guard-hooken
+
+Hver utvikler må installere hooken i sin egen klone. Den stopper commits med gyldige
+fødselsnumre og D-numre. Du trenger Node 20 eller nyere. Se
+[installasjonsveiledningen for fnr-guard](https://github.com/navikt/fnr-guard#kom-i-gang)
+for tilgang til pakken via GitHub Packages.
+
+Kjør fra reporoten:
+
+```sh
+npm install --global @navikt/fnr-guard
+fnr-guard install
+fnr-guard status
+```
+
 ## Feed-API
 
 Kallet som skal brukes av infotrygd og infotrygd-proxy: `GET /api/grunnstonad/v1/feed?sistLesteSekvensId=<sekvensnummer>` 
